@@ -30,3 +30,7 @@ Para cada uma das buscas o componente tenta montar a cadeia e primeiro compara o
 ## Requisitos
 
 * JVM 1.7 ou superior
+
+## Revisão de Código
+
+* Configuration -> linha 85 (path no windows?)
