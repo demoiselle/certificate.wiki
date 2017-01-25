@@ -16,3 +16,7 @@ Para cada uma das buscas o componente tenta montar a cadeia e primeiro compara o
 ## Bibliotecas
 
 * Considerar usar Apache HTTP Cliente Conection
+
+## Requisitos
+
+* JVM 1.7 ou superior
