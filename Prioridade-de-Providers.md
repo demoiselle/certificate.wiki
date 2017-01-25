@@ -17,6 +17,10 @@ Para cada uma das buscas o componente tenta montar a cadeia e primeiro compara o
 
 * Considerar usar Apache HTTP Cliente Conection
 
+## Local de Armazenamento
+
+* Conferir o local do home do usuário em cada SO
+
 ## Requisitos
 
 * JVM 1.7 ou superior
