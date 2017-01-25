@@ -7,9 +7,15 @@ Prioridade de Providers (implements ProviderCA) para tentar montar a cadeia de c
 
 Para cada uma das buscas o componente tenta montar a cadeia e primeiro compara o hash antes de baixar o arquivo ZIP.
 
+## Referências
+
+* Estudar a classe CRLRepositoryFactory
+ * CRL: é a blacklist de certificados
+
 ## Timeouts
 
 * Quais são os valores de **timeout** para conectar e baixar?
+ * Sugestão: 2 segundos para conectar e 10 para baixar
 * Problema com timeout em implementações diferentes 
  * Some non-standard implmentation of this method may ignore the specified timeout. To see the connect timeout set, please call getConnectTimeout()
 
