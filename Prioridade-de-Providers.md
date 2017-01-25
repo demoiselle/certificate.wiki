@@ -7,6 +7,10 @@ Prioridade de Providers (implements ProviderCA) para tentar montar a cadeia de c
 
 Para cada uma das buscas o componente tenta montar a cadeia e primeiro compara o hash antes de baixar o arquivo ZIP.
 
+## Melhorias Futuras
+
+* Buscar nos paths que normalmente estão instalados os Navegadores Firefox na máquina do usuário.
+
 ## Referências
 
 * Estudar a classe CRLRepositoryFactory
