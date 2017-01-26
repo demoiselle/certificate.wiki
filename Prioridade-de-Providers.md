@@ -7,6 +7,14 @@ Prioridade de Providers (implements ProviderCA) para tentar montar a cadeia de c
 
 Para cada uma das buscas o componente tenta montar a cadeia e primeiro compara o hash antes de baixar o arquivo ZIP.
 
+# Implementação
+
+1. ICPBrasilProviderCA
+ * getResourceAsStream("icpbrasil.jks")
+2. ICPBrasilOnLineProviderCA
+ 1. Busca o ZIP **ACcompactado.zip** no home do usuário (/HOME/.java/assinador)
+3. ICPBrasilOnLineITIProviderCA
+
 ## Melhorias Futuras
 
 * Buscar nos paths que normalmente estão instalados os Navegadores Firefox na máquina do usuário.
